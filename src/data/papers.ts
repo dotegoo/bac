@@ -6,7 +6,7 @@ export const SESSIONS = {
   speciala: 'Sesiunea specială',
   vara: 'Sesiunea iunie-iulie',
   toamna: 'Sesiunea august-septembrie',
-  antrenament: 'Teste de antrenament',
+  antrenament: 'Antrenament',
 } as const
 
 export type SessionId = keyof typeof SESSIONS
